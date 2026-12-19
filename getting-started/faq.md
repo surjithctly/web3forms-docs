@@ -29,15 +29,29 @@ To protect your form from unauthorized uses, you can use following measures:
 
 ## 2. GDPR & Privacy
 
-### Are you GDPR Compliant?&#x20;
+### Does Web3Forms store submissions?
 
-We do not store any form submissions of our users. We process them and forward to your email or the endpoint you specified such as webhooks. So, we are confident that we comply with GDPR regulations, but we cannot make any legal statements. You can consult with your legal advisor to ask opinion.&#x20;
+Yes. We store form submissions and send them to your email address and any integrations you enable. We may also store the submitter’s IP address, browser user agent, submission time and referring URL.
 
-There might be server logs containing personally identifiable informations which we delete periodically (every 2 months)
+By default, submission records expire after three years (1,095 days). Customers can shorten this period to as little as seven days in each form’s settings. Pro and Agency customers can also select “Never” to disable automatic expiry. Changes apply to new submissions and submissions restored from spam. Your plan’s dashboard history limit affects which records you can see, not how long they are stored. Automatic deletion may take several days after expiry.
 
-### Where are your servers located?
+### What happens when I mark a submission as spam or restore it?
 
-Our servers are located in the United States US-East Region. We are not based on Europe.&#x20;
+Records flagged as spam on arrival expire after 30 days. In the dashboard, **Mark as spam** starts a new 30-day period. **Not spam** applies the form’s current retention period starting on the day you restore the submission. If “Never” is enabled on Pro or Agency, restoring the submission removes its expiry date.
+
+Deleting a record does not remove copies already delivered to your inbox or integrations.
+
+### How does Web3Forms handle personal data under the GDPR?
+
+For form submissions, Web3Creative acts as your processor if you control the data, or as your sub-processor if you process data for a client. We use service providers for hosting, email delivery and spam prevention. See our [Privacy Policy](https://web3forms.com/privacy) and [Data Processing Agreement](https://web3forms.com/dpa) for details.
+
+### Where can I get the Standard Contractual Clauses (SCCs)?
+
+[Section 10 of our DPA](https://web3forms.com/dpa#sccs) links to the official EU clauses and an editable Web3Forms schedule. Use Module Two if you are a controller or Module Three if you are a processor acting for a controller. Contact [support@web3forms.com](mailto:support@web3forms.com) to complete the transfer details and arrange signatures.
+
+### Where is data processed?
+
+Web3Creative is based in India. We use infrastructure in the United States and service providers in multiple regions. See the sub-processor list in our [Data Processing Agreement](https://web3forms.com/dpa).
 
 ### Are you a registered company?&#x20;
 
