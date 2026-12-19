@@ -47,7 +47,7 @@ For form submissions, Web3Creative acts as your processor if you control the dat
 
 ### Where can I get the Standard Contractual Clauses (SCCs)?
 
-[Section 10 of our DPA](https://web3forms.com/dpa#sccs) links to the official EU clauses and an editable Web3Forms schedule. Use Module Two if you are a controller or Module Three if you are a processor acting for a controller. Contact [support@web3forms.com](mailto:support@web3forms.com) to complete the transfer details and arrange signatures.
+[Section 10 of our DPA](https://web3forms.com/dpa#sccs) provides fillable PDF agreements with the official EU clauses and Web3Forms annexes. The Word worksheet is optional. Use Module Two if you are a controller or Module Three if you are a processor acting for a controller. Contact [support@web3forms.com](mailto:support@web3forms.com) to complete the transfer details and arrange signatures.
 
 ### Where is data processed?
 
